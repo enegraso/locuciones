@@ -1,0 +1,12 @@
+# Ignorar la carpeta de dependencias de Node
+node_modules/
+
+# Ignorar archivos de configuración del sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar archivos con contraseñas o claves secretas
+.env
+
+# Ignorar MP3s
+*.mp3
